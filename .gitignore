@@ -1,0 +1,26 @@
+# Frontend / Node
+node_modules/
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+.vercel
+
+# Backend / Python
+backend/.venv/
+backend/venv/
+backend/memoir.db
+backend/uploads/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & OS
+.env
+.env.local
+.env*.local
+.DS_Store
+*.pem
